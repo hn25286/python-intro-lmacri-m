@@ -1,0 +1,28 @@
+from turtle import *
+
+def square():
+    Length = int(input("Length? "))
+    for counter in range(4):
+        forward(Length)
+        right(90)
+square()
+done()
+
+def triangle():
+    angle = 360 / 3
+    length = int(input("Length? "))
+    for counter in range(3):
+        forward(length)
+        right(angle)
+triangle()
+done()
+
+def polygon():
+    sides = int(input("How many sides? "))
+    length = int(input("Length? "))
+    angle = 360 / sides
+    for counter in range(sides):
+        forward(length)
+        right(angle)
+polygon()
+done()
