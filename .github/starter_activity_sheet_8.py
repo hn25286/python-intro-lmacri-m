@@ -18,11 +18,14 @@ def message():
           print(message)
 
 def timesTable():
-     numm = ""
+     num0 = ""
      num = int(input("Enter a number: "))
-     for i in range(1,5):
-          print(num)
-          nnum = num*num
+     num0 = num
+     for i in range(1,6):
+          print(num0)
+          num0 = num0 * num
+          
+          
 
 def main():
      choice = ""
